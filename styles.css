@@ -53,6 +53,8 @@ p { margin: 0; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; color: var(--navy); text-decoration: none; letter-spacing: -0.02em; }
 .brand-mark { width: 32px; height: 32px; }
+.brand-logo { display: block; height: 40px; width: auto; max-width: 100%; }
+.brand-footer .brand-logo { height: 36px; }
 .brand-accent { color: var(--amber); }
 .site-nav { display: flex; align-items: center; gap: 28px; }
 .site-nav a { color: var(--slate); text-decoration: none; font-weight: 500; font-size: .95rem; transition: color .15s; }
@@ -261,6 +263,8 @@ p { margin: 0; }
   .disclaimer { flex-direction: column; gap: 12px; padding: 22px 20px; }
   .cta-box { padding: 36px 22px; border-radius: 18px; }
   .hero-cta .btn { width: 100%; }
+  .brand-logo { height: 34px; }
+  .brand-footer .brand-logo { height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
