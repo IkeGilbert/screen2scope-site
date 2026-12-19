@@ -1,4 +1,4 @@
-// Scan2Scope: mobile nav + FAQ accordion
+// Screen2Scope: mobile nav + FAQ accordion
 (function () {
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");

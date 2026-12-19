@@ -1,12 +1,12 @@
-# Scan2Scope — Landing Page (Test Site)
+# Screen2Scope — Landing Page (Test Site)
 
-Static marketing landing page for **Scan2Scope**, a preliminary renovation scoping service that turns a 360° virtual tour into a photo-backed Preliminary Scope of Work (PDF) and a ready-to-price Excel Schedule of Values (SOV).
+Static marketing landing page for **Screen2Scope**, a preliminary renovation scoping service that turns a 360° virtual tour into a photo-backed Preliminary Scope of Work (PDF) and a ready-to-price Excel Schedule of Values (SOV).
 
 > This is a public **test** repository for building and previewing the site via GitHub Pages.
 
 ## Live preview
 
-https://ikegilbert.github.io/scan2scope-site/
+https://ikegilbert.github.io/screen2scope-site/
 
 ## Structure
 
@@ -40,7 +40,7 @@ python3 -m http.server 8000
 ## Placeholders to replace before launch
 
 - [ ] Pricing for both service tiers (currently "Pricing TBD" / "Custom / Contact for Pricing")
-- [ ] Contact email (`orders@yourdomain.com`) in the Get Started section
+- [ ] Contact email (`orders@screen2scope.com`) in the Get Started section — placeholder pending email setup
 - [ ] Intake form URL (link the "Request a Scope" buttons to it)
 - [ ] Final custom domain (and a `CNAME` file if used)
 - [ ] Remove `<meta name="robots" content="noindex, nofollow">` from `index.html` when the site is ready to be indexed
