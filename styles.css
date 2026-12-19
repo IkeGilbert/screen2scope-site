@@ -45,6 +45,7 @@ p { margin: 0; }
 /* ---------- Header / nav ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
+  overflow: visible;
   background: rgba(248, 250, 252, .88);
   backdrop-filter: saturate(160%) blur(10px);
   -webkit-backdrop-filter: saturate(160%) blur(10px);
@@ -54,7 +55,11 @@ p { margin: 0; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; color: var(--navy); text-decoration: none; letter-spacing: -0.02em; }
 .brand-mark { width: 32px; height: 32px; }
 .brand-logo { display: block; height: 40px; width: auto; max-width: 100%; }
-.brand-footer .brand-logo { height: 36px; }
+/* Header logo: larger, scales smoothly with viewport (46px on phones -> 58px on desktop).
+   Taller than the 68px bar's inner padding is fine; header/nav allow a slight overhang. */
+.site-header .brand-logo { height: clamp(46px, 3.4vw + 15px, 58px); }
+.nav { overflow: visible; }
+.brand-footer .brand-logo { height: clamp(38px, 2vw + 21px, 46px); }
 .brand-accent { color: var(--amber); }
 .site-nav { display: flex; align-items: center; gap: 28px; }
 .site-nav a { color: var(--slate); text-decoration: none; font-weight: 500; font-size: .95rem; transition: color .15s; }
@@ -263,8 +268,7 @@ p { margin: 0; }
   .disclaimer { flex-direction: column; gap: 12px; padding: 22px 20px; }
   .cta-box { padding: 36px 22px; border-radius: 18px; }
   .hero-cta .btn { width: 100%; }
-  .brand-logo { height: 34px; }
-  .brand-footer .brand-logo { height: 32px; }
+  /* logo sizes are handled by the clamp() rules above so they stay responsive */
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
