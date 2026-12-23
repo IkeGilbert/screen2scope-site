@@ -244,6 +244,28 @@ p { margin: 0; }
 .footer-note a { color: #CBD5E1; }
 .footer-copy { font-size: .84rem; }
 
+
+/* ---------- Coming Soon banner + hero pill ---------- */
+.coming-soon-bar { background: var(--navy); color: #E2E8F0; border-bottom: 1px solid #1E293B; font-size: .9rem; line-height: 1.4; }
+.coming-soon-inner { display: flex; justify-content: center; padding-block: 8px; }
+.coming-soon-text { text-align: center; }
+.coming-soon-label {
+  display: inline-block; background: #FBBF24; color: var(--navy);
+  font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  padding: 2px 9px; border-radius: 999px; vertical-align: 1px;
+}
+.coming-soon-sep { margin: 0 4px 0 6px; color: #94A3B8; }
+.coming-soon-link { color: #FBBF24; font-weight: 700; text-decoration: none; white-space: nowrap; margin-left: 6px; }
+.coming-soon-link:hover { text-decoration: underline; }
+.coming-soon-pill {
+  display: flex; width: fit-content; align-items: center; gap: 8px;
+  background: #FBBF24; color: var(--navy); border: 1px solid #F59E0B;
+  font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  padding: 5px 14px; border-radius: 999px; margin-bottom: 16px;
+  box-shadow: 0 6px 16px -10px rgba(251, 191, 36, .9);
+}
+.coming-soon-pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--navy); }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .hero-inner { grid-template-columns: 1fr; padding: 60px 0 64px; gap: 36px; }
@@ -268,6 +290,10 @@ p { margin: 0; }
   .disclaimer { flex-direction: column; gap: 12px; padding: 22px 20px; }
   .cta-box { padding: 36px 22px; border-radius: 18px; }
   .hero-cta .btn { width: 100%; }
+  .coming-soon-bar { font-size: .84rem; }
+  .coming-soon-inner { padding-block: 7px; }
+  .coming-soon-sep { display: none; }
+  .coming-soon-msg { display: block; margin: 3px 0 1px; }
   /* logo sizes are handled by the clamp() rules above so they stay responsive */
 }
 @media (prefers-reduced-motion: reduce) {
