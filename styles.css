@@ -174,6 +174,7 @@ p { margin: 0; }
 .tier-foot { display: flex; align-items: center; gap: 12px; margin: auto 0 20px; padding-top: 26px; flex-wrap: wrap; }
 .price-badge { font-weight: 700; font-size: .85rem; letter-spacing: .03em; text-transform: uppercase; color: var(--navy); background: #F1F5F9; border: 1px dashed #94A3B8; padding: 6px 12px; border-radius: 8px; }
 .price-note { color: var(--slate); font-weight: 500; font-size: .95rem; }
+.price-amount { color: var(--navy); font-size: 2rem; font-weight: 800; line-height: 1; letter-spacing: -.01em; }
 
 /* ---------- Deliverables ---------- */
 .deliverables { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
@@ -231,7 +232,6 @@ p { margin: 0; }
 .cta-card dd { margin: 0; color: #E2E8F0; font-size: .97rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .cta-card a { color: #FBBF24; font-weight: 600; text-decoration: none; }
 .cta-card a:hover { text-decoration: underline; }
-.placeholder-tag { font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #FDE68A; border: 1px dashed rgba(253, 230, 138, .6); padding: 2px 7px; border-radius: 6px; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy); color: #94A3B8; padding: 44px 0 36px; }
@@ -265,6 +265,14 @@ p { margin: 0; }
   box-shadow: 0 6px 16px -10px rgba(251, 191, 36, .9);
 }
 .coming-soon-pill-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--navy); }
+
+/* Keep the three hero buttons on one row on wide screens with the longer waitlist label */
+@media (min-width: 1200px) {
+  .hero-copy { min-width: 0; }
+  .hero .hero-cta { flex-wrap: nowrap; gap: 10px; }
+  .hero .hero-cta .btn { flex-shrink: 0; white-space: nowrap; }
+  .hero .hero-cta .btn-lg { padding-left: 18px; padding-right: 18px; }
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
