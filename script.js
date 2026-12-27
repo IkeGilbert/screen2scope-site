@@ -184,10 +184,12 @@
       lbImg.alt = img.alt;
       lbCap.textContent = captions[index];
       // Very wide sheets are easier to read on phones when shown larger and scrolled sideways
-      var wide = img.naturalWidth && img.naturalHeight && img.naturalWidth / img.naturalHeight > 2.6;
+      var iw = img.naturalWidth || Number(img.getAttribute("width")) || 0;
+      var ih = img.naturalHeight || Number(img.getAttribute("height")) || 0;
+      var wide = iw && ih && iw / ih > 2.6;
       lbImg.classList.toggle("is-wide", !!(wide && window.innerWidth < 760));
       if (wide && window.innerWidth < 760) {
-        lbImg.style.width = Math.round(img.naturalWidth * 0.5) + "px";
+        lbImg.style.width = Math.round(iw * 0.5) + "px";
       } else {
         lbImg.style.width = "";
       }
