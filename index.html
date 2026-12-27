@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224">
+<link rel="stylesheet" href="styles.css?v=20261227">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -292,6 +292,77 @@
       </article>
     </div>
 
+
+    <!-- Inside the Excel Project File: preview carousel -->
+    <div class="excel-preview card" id="excel-preview" aria-labelledby="excel-preview-title">
+      <div class="xp-head">
+        <p class="kicker">Excel Project File</p>
+        <h3 id="excel-preview-title">Inside the Excel Project File</h3>
+        <p class="xp-note">Sample residential project data &mdash; select a tab or tap any preview to zoom.</p>
+      </div>
+
+      <div class="xp-tabs" role="tablist" aria-label="Excel tabs">
+        <button class="xp-tab" role="tab" id="xp-tab-0" aria-controls="xp-panel-0" aria-selected="true" tabindex="0" type="button">GUIDE</button>
+        <button class="xp-tab" role="tab" id="xp-tab-1" aria-controls="xp-panel-1" aria-selected="false" tabindex="-1" type="button">Estimate (SOV)</button>
+        <button class="xp-tab" role="tab" id="xp-tab-2" aria-controls="xp-panel-2" aria-selected="false" tabindex="-1" type="button">Client Submittal</button>
+        <button class="xp-tab" role="tab" id="xp-tab-3" aria-controls="xp-panel-3" aria-selected="false" tabindex="-1" type="button">Drywall Takeoff</button>
+        <button class="xp-tab" role="tab" id="xp-tab-4" aria-controls="xp-panel-4" aria-selected="false" tabindex="-1" type="button">Siding Takeoff</button>
+      </div>
+
+      <div class="xp-stage" aria-roledescription="carousel" aria-label="Excel project file previews">
+        <button class="xp-arrow xp-prev" type="button" aria-label="Previous preview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="xp-viewport">
+          <div class="xp-slide" role="tabpanel" id="xp-panel-0" aria-labelledby="xp-tab-0">
+            <button class="xp-zoom" type="button" data-full="assets/mockups/excel-guide.png" aria-label="Zoom in on the GUIDE tab preview">
+              <img src="assets/mockups/excel-guide.png" width="1635" height="1959" alt="GUIDE tab: quick-start guide explaining how to use each tab for a client submittal, with the yellow and blue Editing Key." decoding="async">
+              <span class="xp-zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap to zoom</span>
+            </button>
+          </div>
+          <div class="xp-slide" role="tabpanel" id="xp-panel-1" aria-labelledby="xp-tab-1" hidden>
+            <button class="xp-zoom" type="button" data-full="assets/mockups/excel-sov.png" aria-label="Zoom in on the Estimate (SOV) tab preview">
+              <img src="assets/mockups/excel-sov.png" width="3291" height="702" alt="Estimate (SOV) tab for the sample project: project header, Project Total and Optional Total, and 12 scope lines with status, quantity, pricing, vendor, and Base or Optional columns." loading="lazy" decoding="async">
+              <span class="xp-zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap to zoom</span>
+            </button>
+          </div>
+          <div class="xp-slide" role="tabpanel" id="xp-panel-2" aria-labelledby="xp-tab-2" hidden>
+            <button class="xp-zoom" type="button" data-full="assets/mockups/excel-submittal.png" aria-label="Zoom in on the Client Submittal tab preview">
+              <img src="assets/mockups/excel-submittal.png" width="1853" height="1674" alt="Client Submittal tab for the sample project: client-facing proposal with project header, Total Estimated Project Cost, scope lines, and optional items listed separately." loading="lazy" decoding="async">
+              <span class="xp-zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap to zoom</span>
+            </button>
+          </div>
+          <div class="xp-slide" role="tabpanel" id="xp-panel-3" aria-labelledby="xp-tab-3" hidden>
+            <button class="xp-zoom" type="button" data-full="assets/mockups/excel-drywall.png" aria-label="Zoom in on the Drywall Takeoff tab preview">
+              <img src="assets/mockups/excel-drywall.png" width="2945" height="587" alt="DRYWALL TAKEOFF tab with four sample rooms, ceiling toggles, wall and ceiling totals, a 10% waste allowance, 32 SF board count, total sell, vendor PO, and gross profit." loading="lazy" decoding="async">
+              <span class="xp-zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap to zoom</span>
+            </button>
+          </div>
+          <div class="xp-slide" role="tabpanel" id="xp-panel-4" aria-labelledby="xp-tab-4" hidden>
+            <button class="xp-zoom" type="button" data-full="assets/mockups/excel-siding.png" aria-label="Zoom in on the Siding Takeoff tab preview">
+              <img src="assets/mockups/excel-siding.png" width="2682" height="469" alt="SIDING TAKEOFFS tab with four sample elevations, 10% waste, opening deductions, the adjustable $11.42 per SF guide rate, and total siding SF and estimate." loading="lazy" decoding="async">
+              <span class="xp-zoom-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap to zoom</span>
+            </button>
+          </div>
+        </div>
+        <button class="xp-arrow xp-next" type="button" aria-label="Next preview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <p class="xp-caption" id="xp-caption" aria-live="polite">GUIDE &mdash; Quick-start walkthrough of every tab, plus the color key for editable cells.</p>
+
+      <div class="xp-controls">
+        <button class="xp-play" type="button" aria-pressed="false" aria-label="Pause automatic slide rotation">
+          <svg class="xp-icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <svg class="xp-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg>
+          <span class="xp-play-label">Pause</span>
+        </button>
+        <div class="xp-progress" aria-hidden="true"><span class="xp-progress-bar"></span></div>
+        <span class="xp-counter" aria-hidden="true">1 / 5</span>
+      </div>
+    </div>
+
     <!-- Disclaimer -->
     <aside class="disclaimer" aria-labelledby="disclaimer-title">
       <div class="disclaimer-icon">
@@ -378,7 +449,19 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<div class="lightbox" id="excel-lightbox" role="dialog" aria-modal="true" aria-label="Excel preview, enlarged" hidden>
+  <div class="lightbox-bar">
+    <p class="lightbox-caption"></p>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged preview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="lightbox-body">
+    <img class="lightbox-img" src="assets/mockups/excel-guide.png" alt="">
+  </div>
+</div>
+
+<script src="script.js?v=20261227"></script>
 <script data-goatcounter="https://screen2scope.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
